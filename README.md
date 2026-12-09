@@ -5,7 +5,7 @@
 
 Here are some ideas to get you started:
 
-##I am a Diploma in Information Technology student at **Politeknik Kuala Terengganu**.
+-I am a Diploma in Information Technology student at **Politeknik Kuala Terengganu**.
 
 ##🛠️ Tech Stack & Tools
 - **Front-End:** HTML5, CSS3, JavaScript, Bootstrap 5

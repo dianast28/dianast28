@@ -13,9 +13,9 @@ Terengganu**,taught by **[En. Fareez](https://github.com/fare4z)**
 - **Tools & VCS:** Git, GitHub, VS Code, Laragon / XAMPP
 
 ##🚀 Currently Learning & Building
-- Learning Git and GitHub workflows.
-- Developing database-driven web applications.
-- Building responsive websites using Bootstrap 5.
+- Mastering Git & GitHub workflows (cloning, committing, branching, and pushing)
+- Developing database-driven web applications for **DFP40443**
+- Building responsive user interfaces using Bootstrap 5
 
 ##📚 My Course
 - **Course:** DFP40443 – Full Stack Web Development
@@ -25,5 +25,6 @@ Terengganu**,taught by **[En. Fareez](https://github.com/fare4z)**
 ##📫 Connect With Me
 - GitHub: https://github.com/dianast28
 - Email: noordianas07@gmail.com
+- Website: https://dianast28.github.io
   
 

@@ -1,8 +1,6 @@
 ## Hi there,I'm SITI NOOR DIANA BINTI WAHAB! 👋
 
 
-**dianast28/dianast28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 Diploma in Information Technology (Digital Technology) student taking **DFP40443

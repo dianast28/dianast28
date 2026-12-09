@@ -25,5 +25,5 @@ Terengganu**,taught by **[En. Fareez](https://github.com/fare4z)**
 ##📫 Connect With Me
 - GitHub: https://github.com/dianast28
 - Email: noordianas07@gmail.com
-- Website: https://dianast28.github.io
+  
 

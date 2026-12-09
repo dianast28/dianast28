@@ -1,11 +1,13 @@
-## Hi there,I'm Diana! 👋
+## Hi there,I'm SITI NOOR DIANA BINTI WAHAB! 👋
 
 
 **dianast28/dianast28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
--I am a Diploma in Information Technology student at **Politeknik Kuala Terengganu**.
+Diploma in Information Technology (Digital Technology) student taking **DFP40443
+— Full Stack Web Development** (Session 2 2026/2027) at **Politeknik Kuala 
+Terengganu**,taught by **[En. Fareez](https://github.com/fare4z)**..
 
 ##🛠️ Tech Stack & Tools
 - **Front-End:** HTML5, CSS3, JavaScript, Bootstrap 5
@@ -24,4 +26,6 @@ Here are some ideas to get you started:
 
 ##📫 Connect With Me
 - GitHub: https://github.com/dianast28
+- Email: noordianas07@gmail.com
+- Website: https://dianast28.github.io
 
